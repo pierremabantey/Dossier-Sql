@@ -1,0 +1,4 @@
+1;Ama;Kossi;React
+2;Jean;Mensah;TypeScript
+3;Akou;Tété;HTML/CSS
+4;Kodjo;Amégan;JavaScript  
